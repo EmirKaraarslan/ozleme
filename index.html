@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#0f172a">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>YKS Tercih Listem</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="style.css">
+    <!-- SheetJS for reading Excel -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>YKS Tercih Listem</h1>
+            <div class="header-actions">
+                <button id="saveBtn" class="btn btn-primary">Değişiklikleri Kaydet</button>
+                <button id="resetBtn" class="btn btn-secondary" title="Excel'den orjinal veriyi tekrar yükler">Sıfırla</button>
+            </div>
+        </header>
+
+        <div class="status-message" id="statusMessage"></div>
+
+        <div class="tabs-container" id="tabsContainer">
+            <!-- Tabs will be generated here -->
+        </div>
+
+        <div class="table-container">
+            <table id="preferenceTable">
+                <thead>
+                    <tr id="tableHeader">
+                        <!-- Headers will be generated here -->
+                    </tr>
+                </thead>
+                <tbody id="tableBody">
+                    <!-- Rows will be generated here -->
+                </tbody>
+            </table>
+        </div>
+        
+        <!-- Loading overlay -->
+        <div id="loading" class="loading-overlay">
+            <div class="spinner"></div>
+            <p>Veriler Yükleniyor...</p>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
